@@ -1,6 +1,6 @@
 # k-num-modular
 
-K0171 · 模运算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0171 · 模运算 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 模运算引擎，实现平方-乘模幂(mod_pow)与扩展欧几里得模逆元，支持负底数欧几里得归一化，拒绝非正模数与负指数。
 
@@ -11,7 +11,7 @@ K0171 · 模运算 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import num_modular;`：
 
 ```sh
-k add kense-labs/k-num-modular --version "^0.1.0"
+k add kense-labs/k-num-modular --version "^0.1.1"
 k lock
 k audit
 ```
