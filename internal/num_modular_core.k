@@ -1,4 +1,4 @@
-namespace core;
+namespace num_modular_core;
 import std;
 
 fn norm_mod(x: i64, m: i64) -> i64 {

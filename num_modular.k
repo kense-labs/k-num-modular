@@ -1,6 +1,6 @@
 namespace num_modular;
 import std;
-import .internal.core;
+import .internal.num_modular_core;
 
 struct ModMeta {
     modulus: i64 = 1,
@@ -17,13 +17,13 @@ fn mod_pow(base: i64, exp: i64, modulus: i64, out: i64&) -> i64 {
     if modulus <= 0 || modulus > 3037000499 || exp < 0 {
         return 1;
     }
-    out = core::pow_mod_loop(base, exp, modulus);
+    out = num_modular_core::pow_mod_loop(base, exp, modulus);
     return 0;
 }
 
 fn mod_inv(a: i64, modulus: i64, out: i64&) -> i64 {
     out = 0;
     if modulus <= 1 || modulus > 3037000499 { return 1; }
-    if !core::ext_inv(a, modulus, out) { return 2; }
+    if !num_modular_core::ext_inv(a, modulus, out) { return 2; }
     return 0;
 }
