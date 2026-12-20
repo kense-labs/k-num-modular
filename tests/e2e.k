@@ -16,5 +16,9 @@ fn main() {
     // 03: modular inverse exists iff coprime
     assert(num_modular::mod_inv(3, 11, r) == 0 && r == 4 && (3 * r) % 11 == 1);
     assert(num_modular::mod_inv(4, 8, r) == 2);
+
+    // 04: non-invertible & ok diagnostics
+    assert(num_modular::modular_diagnostic(2) == "modular inverse does not exist");
+    assert(num_modular::modular_diagnostic(0) == "ok");
     print("E2E OK");
 }
