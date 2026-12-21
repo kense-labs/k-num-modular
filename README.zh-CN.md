@@ -2,13 +2,13 @@
 
 [English](README.md) | 简体中文
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![K >= 0.8.5](https://img.shields.io/badge/K-%3E%3D0.8.5-0f766e.svg)](https://github.com/kense-labs/klang) [![版本](https://img.shields.io/badge/version-v0.1.3-1d4ed8.svg)](CHANGELOG.md) [![端到端覆盖率](https://img.shields.io/badge/E2E%20Coverage-100.00%25-16a34a.svg)](tests/e2e.k) [![形式化验证](https://img.shields.io/badge/TLC%201.7.4-PASS%20x2-16a34a.svg)](verification/README.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![K >= 0.8.5](https://img.shields.io/badge/K-%3E%3D0.8.5-0f766e.svg)](https://github.com/kense-labs/klang) [![版本](https://img.shields.io/badge/version-v0.2.0-1d4ed8.svg)](CHANGELOG.md) [![端到端覆盖率](https://img.shields.io/badge/E2E%20Coverage-100.00%25-16a34a.svg)](tests/e2e.k) [![形式化验证](https://img.shields.io/badge/TLC%201.7.4-PASS%20x2-16a34a.svg)](verification/README.md)
 
 **K0171** · K 语言 **模运算** 纯 K 库（所属领域：基础库 / 精确数值），隶属 [Kense K 语言生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)。
 
 ## 功能简介
 
-模运算引擎，实现平方-乘模幂(mod_pow)与扩展欧几里得模逆元，支持负底数欧几里得归一化，拒绝非正模数与负指数。
+模运算引擎，实现平方-乘模幂(`mod_pow`)、扩展欧几里得模逆元(`mod_inv`)、归一化(`mod_norm`)、模加减乘除(`mod_add`/`mod_sub`/`mod_mul`/`mod_div`)及中国剩余定理(`crt_pair`)，支持负底数欧几里得归一化，拒绝非正模数与负指数。
 
 ## 架构设计
 

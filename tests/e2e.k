@@ -20,5 +20,22 @@ fn main() {
     // 04: non-invertible & ok diagnostics
     assert(num_modular::modular_diagnostic(2) == "modular inverse does not exist");
     assert(num_modular::modular_diagnostic(0) == "ok");
+
+    // 05: mod_norm, mod_add, mod_sub, mod_mul
+    assert(num_modular::mod_norm(-13, 5, r) == 0 && r == 2);
+    assert(num_modular::mod_norm(5, 0, r) == 1);
+    assert(num_modular::mod_add(7, 8, 10, r) == 0 && r == 5);
+    assert(num_modular::mod_sub(3, 8, 10, r) == 0 && r == 5);
+    assert(num_modular::mod_mul(-4, 6, 7, r) == 0 && r == 4);
+
+    // 06: mod_div
+    assert(num_modular::mod_div(6, 3, 11, r) == 0 && r == 2);
+    assert(num_modular::mod_div(5, 4, 8, r) == 2);
+
+    // 07: crt_pair
+    var cm: i64 = 0;
+    assert(num_modular::crt_pair(2, 3, 3, 5, r, cm) == 0 && r == 8 && cm == 15);
+    assert(num_modular::crt_pair(1, 4, 2, 6, r, cm) == 2);
+    assert(num_modular::crt_pair(1, 4, 3, 6, r, cm) == 0 && r == 9 && cm == 12);
     print("E2E OK");
 }

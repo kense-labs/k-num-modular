@@ -3,8 +3,15 @@
 建议导入名为 `num_modular`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-mod_pow(input, options) -> Result
-modular_diagnostic(error) -> Diagnostic
+mod_pow(base: i64, exp: i64, modulus: i64, out: i64&) -> i64
+mod_inv(a: i64, modulus: i64, out: i64&) -> i64
+mod_norm(a: i64, modulus: i64, out: i64&) -> i64
+mod_add(a: i64, b: i64, modulus: i64, out: i64&) -> i64
+mod_sub(a: i64, b: i64, modulus: i64, out: i64&) -> i64
+mod_mul(a: i64, b: i64, modulus: i64, out: i64&) -> i64
+mod_div(a: i64, b: i64, modulus: i64, out: i64&) -> i64
+crt_pair(a1: i64, m1: i64, a2: i64, m2: i64, out_r: i64&, out_m: i64&) -> i64
+modular_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |
