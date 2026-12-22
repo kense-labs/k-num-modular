@@ -4,5 +4,12 @@
   "mutant": [
     "if modulus <= 0 || modulus > 3037000499 || exp < 0",
     "if modulus <= 0 || modulus > 3037000499"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 98,
+    "prefix": 97,
+    "previousFull": 48,
+    "previousSource": "a6e2b899088e76eb90ab3292c6f4399a0af932ac",
+    "preservedRowsSha256": "e7df0708adabf237970aafabc0b16815d331b27308e3f90c0f8347fc87489299"
+  }
 }
