@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `a6e2b899088e76eb90ab3292c6f4399a0af932ac`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `4875907b467fbee33ac9ab7513cbccc4fe2a7a3e`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为模运算引擎，实现平方-乘模幂(mod_pow)与扩展欧几里得模逆元，支持负底数欧几里得归一化，拒绝非正模数与负指数。
-- [独立判据及枚举](model.k) 生成 48 个观察值，期望为真的有 27 个，为假的有 21 个。
+- [独立判据及枚举](model.k) 生成 98 个观察值，期望为真的有 60 个，为假的有 38 个。
 - 输入边界为底数 -3..3、指数 -1..4 与模数 0..7 的组合，与朴素连乘参考核对模幂结果及非法参数拒绝。
-- 契约文件 SHA-256 为 `a3af2996e07352ce47e6192d35d3cbf97e9e6aed96604ec3b9dc49f42fd6f215`。
+- 契约文件 SHA-256 为 `413b106904734a9be8878a62302a263aaab07d84f8654f11956e88cd6e8a3cf7`。
 
 ## 结果
 
 ```text
-states: 95 generated, 48 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=47 Evaluate=47
+states: 195 generated, 98 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=97 Evaluate=97
 VERDICT: PASS
-states: 97 generated, 49 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=48 Evaluate=48
+states: 197 generated, 99 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=98 Evaluate=98
 VERDICT: PASS
 ```
 
